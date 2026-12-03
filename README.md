@@ -2,9 +2,9 @@
 
 Companion code for two papers on the Kostlan–Shub–Smale field and the spiked tensor model, by Jean-Marc Azaïs, Federico Dalmao and Yohann De Castro:
 
-> **Non-asymptotic First- and Second-Order Tail Brackets for the Kostlan–Shub–Smale Field and Spherical _k_-Spin Complexity** (the KSS paper). A two-sided bracket $(1-\varepsilon(u))\,\delta_*(u)\le\mathbb P\{\sup X>u\}\le\delta_*(u)$ for the supremum of the Kostlan–Shub–Smale field on the sphere at every finite $(k,d)$, the Kac–Rice integral $\delta_*$ in closed form as a finite Hermite sum with two explicit relaxations, and a non-asymptotic bracket for the annealed complexity of the spherical _k_-spin Hamiltonian.
+> **Non-asymptotic First- and Second-Order Tail Brackets for the Kostlan–Shub–Smale Field and Spherical _k_-Spin Complexity** (the KSS paper, [arXiv:2611.09459](https://arxiv.org/abs/2611.09459)). A two-sided bracket $(1-\varepsilon(u))\,\delta_*(u)\le\mathbb P\{\sup X>u\}\le\delta_*(u)$ for the supremum of the Kostlan–Shub–Smale field on the sphere at every finite $(k,d)$, the Kac–Rice integral $\delta_*$ in closed form as a finite Hermite sum with two explicit relaxations, and a non-asymptotic bracket for the annealed complexity of the spherical _k_-spin Hamiltonian.
 
-> **The _t_-spacing test for a spiked tensor** (the statistics paper). Power of the exact, variance-free _t_-spacing test, asymptotic minimaxity of the argmax with the sharp constant $(d-1)/(k\lambda^2)$, and the deficiency bracket at high signal.
+> **The _t_-spacing test for a spiked tensor** (the statistics paper, [arXiv:2611.37188](https://arxiv.org/abs/2611.37188)). Power of the exact, variance-free _t_-spacing test, asymptotic minimaxity of the argmax with the sharp constant $(d-1)/(k\lambda^2)$, and the deficiency bracket at high signal.
 
 Both papers descend from the manuscript *Non-asymptotic Tail Bounds for the Kostlan–Shub–Smale Field: Tensor PCA and Spherical k-Spin Complexity* (June 2026), which this repository originally accompanied.
 
@@ -66,17 +66,19 @@ The GOE of size $n$ is in the Mehta normalisation, $\mathrm{Var}(G_{ii})=1$, $\m
 ## Citation
 
 ```bibtex
-@unpublished{azais2026kss,
-  title  = {Non-asymptotic First- and Second-Order Tail Brackets for the Kostlan--Shub--Smale Field
-            and Spherical $k$-Spin Complexity},
-  author = {Aza{\"\i}s, Jean-Marc and Dalmao, Federico and De Castro, Yohann},
-  year   = {2026}
+@article{azais2026kss,
+  title   = {Non-asymptotic First- and Second-Order Tail Brackets for the Kostlan--Shub--Smale Field
+             and Spherical $k$-Spin Complexity},
+  author  = {Aza{\"\i}s, Jean-Marc and Dalmao, Federico and De Castro, Yohann},
+  journal = {arXiv preprint arXiv:2611.09459},
+  year    = {2026}
 }
 
-@unpublished{azais2026spacing,
-  title  = {The $t$-spacing test for a spiked tensor},
-  author = {Aza{\"\i}s, Jean-Marc and Dalmao, Federico and De Castro, Yohann},
-  year   = {2026}
+@article{azais2026spacing,
+  title   = {The $t$-spacing test for a spiked tensor},
+  author  = {Aza{\"\i}s, Jean-Marc and Dalmao, Federico and De Castro, Yohann},
+  journal = {arXiv preprint arXiv:2611.37188},
+  year    = {2026}
 }
 ```
 

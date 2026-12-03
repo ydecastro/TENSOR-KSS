@@ -1,10 +1,11 @@
 # The *t*-spacing test for a spiked tensor: code for every number
 
 This folder recomputes every number of the paper *The t-spacing test for a spiked tensor* (Azaïs, Dalmao, and
-De Castro, 2026) that comes from a computation: tables, simulated powers and deficiencies, constants printed
-with digits, thresholds, Figure 1. Statement numbers, labels and section names refer to the version of 2026-11-18
-(23 pages, and 12 pages of Supplementary Material). Statements of the Supplementary Material are numbered A to F
-(for example Lemma C.2).
+De Castro, 2026, [arXiv:2611.37188](https://arxiv.org/abs/2611.37188)) that comes from a computation: tables,
+simulated powers and deficiencies, constants printed with digits, thresholds, Figures 1 and 2. Statement numbers,
+labels and section names refer to arXiv:2611.37188v1 (2026-11-27), whose numbering is that of the version for the
+Annals of Statistics (24 pages, and 16 pages of Supplementary Material). Statements of the Supplementary Material
+are numbered A to F (for example Lemma C.2); in the arXiv version it is appended to the paper as Appendices A to F.
 
 ## Layout
 
